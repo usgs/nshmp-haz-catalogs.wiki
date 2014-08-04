@@ -2,7 +2,7 @@
 
 With each release of the NSHM, a variety of earthquake catalogs are compiled and subsequently processed to remove duplicate, dependent (foreshocks and aftershocks), and anthropogenic events. Gridded seismicity source models in hazard calculations are derived from final, filtered catalogs. The tables below outline the processing steps applied to each catalog available in this repository.
 
-### 2014 NSHM Catalogs
+### [2014 NSHM Catalogs](https://github.com/usgs/nshmp-haz-catalogs/tree/master/2014)
 
 Details of the earthquake catalogs used in constructing the 2014 NSHM, by file. For 2014, anthropogenic events are classified as mining-related and/or explosions (M&E), or potentially fluid induced (PFI). Declustered catalogs (dependent events removed) only include M ≥ 2.5 events.
 
@@ -20,7 +20,7 @@ Name | Region | Duplicate | Dependent | Anthro. M&E | Anthro. PFI
 WUS = Western US  
 CEUS = Central & Eastern US  
 
-### 2008 NSHM Catalogs
+### [2008 NSHM Catalogs](https://github.com/usgs/nshmp-haz-catalogs/tree/master/2008)
 
 Details of the earthquake catalogs used in constructing the 2008 NSHM, by file.
 
