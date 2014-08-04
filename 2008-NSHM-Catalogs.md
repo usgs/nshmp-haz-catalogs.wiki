@@ -8,8 +8,7 @@ emb.cc  |CEUS|❌|❌|❌|mbLg ≥ 3
 wmm.c   |WUS |✅|✅|✅
 wmm.c_nd|WUS |❌|✅|✅
 wmm.cc  |WUS |❌|❌|❌|Mw ≥ 4
-  
-  
+
 ✅ = events included  
 ❌ = events deleted  
 WUS = Western US  
