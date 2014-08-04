@@ -4,10 +4,10 @@ Name | Region | Duplicates | Aftershocks | Anthropogenic | Min. Magnitude
 :--|:--:|:--:|:--:|:--:|:--
 emb.c   |CEUS|✅|✅|✅
 emb.c_nd|CEUS|❌|✅|✅
-emb.cc  |CEUS|❌|❌|❌|
+emb.cc  |CEUS|❌|❌|❌|mbLg ≥ 3
 wmm.c   |WUS |✅|✅|✅
 wmm.c_nd|WUS |❌|✅|✅
-wmm.cc  |WUS |❌|❌|❌
+wmm.cc  |WUS |❌|❌|❌|Mw ≥ 4
 
 
 ✅ = events included  
