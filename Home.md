@@ -1,6 +1,6 @@
 ## National Seismic Hazard Model (NSHM) Earthquake Catalogs
 
-With each release of the NSHM, a variety of earthquake catalogs are compiled and subsequently processed to remove duplicate, dependent (foreshocks and aftershocks), and anthropogenic events of varying types. The final final catalog of indepentend earthquakes are then used to build gridded seismicity source models for hazard calculations.
+With each release of the NSHM, a variety of earthquake catalogs are compiled and subsequently processed to remove duplicate, dependent (foreshocks and aftershocks), and anthropogenic events. Gridded seismicity source models in hazard calculations are derived from final, filtered catalogs. The tables below outline the processing steps applied to each catalog available in this repository.
 
 ### 2014 NSHM Catalogs
 
