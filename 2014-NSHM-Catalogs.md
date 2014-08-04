@@ -1,7 +1,7 @@
 Details of the earthquake catalogs used in constructing the 2014 NSHM, by file.
 
 Name | Region | Duplicates | Aftershocks | Mining & Explosions | Potential Fluid Induced | Notes
-:----|:------:|:----------:|:-----------:|:-------------:|:----:
+:----|:------:|:----------:|:-----------:|:-------------:|:----:|--
 2014_emm.c2|CEUS|❌|✅|✅|1
 2014_emm.c3|CEUS|❌|❌|✅|1
 2014_emm.c4|CEUS|❌|❌|❌|2,3
