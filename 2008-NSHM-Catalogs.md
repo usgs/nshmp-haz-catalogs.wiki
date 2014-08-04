@@ -9,6 +9,7 @@ wmm.c   |WUS |✅|✅|✅
 wmm.c_nd|WUS |❌|✅|✅
 wmm.cc  |WUS |❌|❌|❌|Mw ≥ 4
   
+  
 ✅ = events included  
 ❌ = events deleted  
 WUS = Western US  
