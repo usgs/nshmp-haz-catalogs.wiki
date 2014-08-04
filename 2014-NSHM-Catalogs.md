@@ -1,4 +1,4 @@
-Details of the earthquake catalogs used in constructing the 2014 NSHM, by file. For 2014, anthropogenic events are classified as being related to mining-related and explosions (M&E) or potentially fluid induced (PFI).
+Details of the earthquake catalogs used in constructing the 2014 NSHM, by file. For 2014, anthropogenic events are classified as mining-related and/or explosions (M&E), or potentially fluid induced (PFI).
 
 Name | Region | Duplicate | Dependent | Anthro. M&E | Anthro. PFI | Notes
 :----|:------:|:----------:|:---------:|:-------------:|:----:|:--
