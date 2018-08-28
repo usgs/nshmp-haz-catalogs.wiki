@@ -59,8 +59,9 @@ Example:
 ```
 
 
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
@@ -135,8 +136,9 @@ Example:
 ```
 
 
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
@@ -171,8 +173,9 @@ Example:
 ```
 
 
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
@@ -198,9 +201,11 @@ Example:
 ```
 
 
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
+
 
 <div align="center">
   <h3>

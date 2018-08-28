@@ -41,8 +41,9 @@ well as the executables, build/exe/adaptiveAgrid and build/exe/fixedAgrid, when
 [running from executables](#running-from-executables).
 
 
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
@@ -92,9 +93,9 @@ agrid code.
 java -cp nshmp-haz-catalogs.jar agrid.CEUSFixedCalc catalogFile [config]
 ```
 
-
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
@@ -182,9 +183,9 @@ Example:
 path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile fixedModelExample.in 2012 1.0 50.0 1
 ```
 
-
-<small><small><small> [Back to top](#overview) </small></small></small>
----
+***
+[Back to top](#overview)
+***
 <br>
 
 
