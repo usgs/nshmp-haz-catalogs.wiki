@@ -2,11 +2,11 @@
 <table>
   <tbody>
     <tr>
-      <td> <a href="home"> Home </a></td>
+      <td><h3><a href="home"> Home </a></h3></td>
     </tr>
     <tr></tr>
     <tr>
-      <td> <a href="building-&-running"> Building &amp; Running </a></td>
+      <td><h3><a href="building-&-running"> Building &amp; Running </a></h3></td>
     </tr>
   </tbody>
 </table>
