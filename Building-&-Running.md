@@ -150,5 +150,5 @@ Where:
 
 Example:
 ```bash
-path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile modelExample.in 2012 1.0 50.0
+path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile fixedModelExample.in 2012 1.0 50.0
 ```
