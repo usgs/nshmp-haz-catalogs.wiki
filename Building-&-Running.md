@@ -86,17 +86,17 @@ cd path/to/adaptive/output/files
 ```bash
 cp path/to/nshmp-haz-catalogs/etc/adaptive/agridExampleParameters.in .
 ```
-See [nshmp-haz-catalogs/etc/adaptive/agridExampleParameters.in](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/agridExampleParameters.in)
+See [adaptiveExampleParameters.in](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/adaptiveExampleParameters.in)
 
 
 #### 3. Update the following parameters, at minimum, in `agridExampleParameters.in`:
 - `Catalog_Name`: Path to the catalog file
 - `Completeness_File`: Path to a completeness file
-  - See [nshmp-haz-catalogs/etc/adaptive/completeness_maps](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/completeness_maps)
+  - See [completeness_maps](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/completeness_maps)
 - `Polygons_for_Gaps`: Path to the polygons directory
-  - See [nshmp-haz-catalogs/etc/adaptive/polygons_for_gaps](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/polygons_for_gaps)
+  - See [polygons_for_gaps](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/polygons_for_gaps)
 - `Catalog_Gaps_File`: Path to catalog gaps file
-  - See [nshmp-haz-catalogs/etc/adaptive/catalog_gaps.txt](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/catalog_gaps.txt)
+  - See [catalog_gaps.txt](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/catalog_gaps.txt)
 
 
 #### 4. Run adaptive executable:
@@ -128,11 +128,13 @@ cd path/to/fixed/output/files
 ```bash
 cp path/to/nshmp-haz-catalogs/etc/fixed/modelExample.in .
 ``` 
+See [fixedModelExample.in](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/fixed/fixedModelExample.in)
 
 #### 3. Copy region bounds file (file name cannot be changed):
 ```bash
 cp path/to/nshmp-haz-catalogs/etc/fixed/ena.gctrl .
 ```
+See [ena.gctrl](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/fixed/ena.gctrl)
 
 #### 4. Run fixed agrid:
 General syntax:
