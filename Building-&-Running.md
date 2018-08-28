@@ -84,12 +84,12 @@ cd path/to/adaptive/output/files
 
 #### 2. Copy example agrid parameter file:
 ```bash
-cp path/to/nshmp-haz-catalogs/etc/adaptive/agridExampleParameters.in .
+cp path/to/nshmp-haz-catalogs/etc/adaptive/adaptiveExampleParameters.in .
 ```
 See [adaptiveExampleParameters.in](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/adaptiveExampleParameters.in)
 
 
-#### 3. Update the following parameters, at minimum, in `agridExampleParameters.in`:
+#### 3. Update the following parameters, at minimum, in `adaptiveExampleParameters.in`:
 - `Catalog_Name`: Path to the catalog file
 - `Completeness_File`: Path to a completeness file
   - See [completeness_maps](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/adaptive/completeness_maps)
@@ -112,7 +112,7 @@ Where:
 
 Example:
 ```bash
-./adaptiveAgrid agridExampleParameters.in new agridSummary.txt
+./adaptiveAgrid adaptiveExampleParameters.in new agridSummary.txt 0
 ```
 
 
