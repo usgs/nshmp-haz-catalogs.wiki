@@ -202,7 +202,7 @@ Example:
 ---
 <br>
 
-<center>
+<div align="center">
   Previous: <a href="building-&-running"> Building &amp; Running </a> &emsp; &emsp;
-</center>
+</div>
 

@@ -3,7 +3,7 @@
 
 - [Building & Running](building-&-running)
 
-<center>
+<div align="center">
   Next: <a href="building-&-running"> Building &amp; Running </a>
-</center>
+</div>
 
