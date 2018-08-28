@@ -16,7 +16,7 @@
 
 
 <!-- Building -->
-# Building 
+## Building 
 
 ### Clone GitHub Repository
 ```bash
@@ -48,7 +48,7 @@ well as the executables, build/exe/adaptiveAgrid and build/exe/fixedAgrid, when
 
 
 <!-- Running with Java -->
-# Running with Java
+## Running with Java
 
 General syntax:
 ```bash
@@ -100,7 +100,7 @@ java -cp nshmp-haz-catalogs.jar agrid.CEUSFixedCalc catalogFile [config]
 
 
 <!-- Running from Executables -->
-# Running from Executables
+## Running from Executables
 
 ### Adaptive Agrid
 
