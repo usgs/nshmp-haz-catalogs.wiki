@@ -4,7 +4,9 @@
 <table>
   <tbody>
     <tr>
-      <td><b><a href="home"> Home </a></b></td>
+      <td>
+        <b><a href="home"> Home </a></b>
+      </td>
     </tr>
     <tr></tr>
     <tr>
@@ -15,3 +17,5 @@
     </tr>
   </tbody>
 </table>
+
+<br>
