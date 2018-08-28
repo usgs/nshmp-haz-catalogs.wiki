@@ -189,6 +189,8 @@ path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile fixedModelExample.in
 
 
 <div align="center">
-  Previous: <a href="home"> Home </a> &emsp; &emsp;
-  Next: <a href="configuration"> Configuration </a>
+  <h3> 
+    Previous: <a href="home"> Home </a> &emsp; &emsp;
+    Next: <a href="configuration"> Configuration </a>
+  </h3>
 </div>

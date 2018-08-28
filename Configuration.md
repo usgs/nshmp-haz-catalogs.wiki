@@ -203,6 +203,8 @@ Example:
 <br>
 
 <div align="center">
-  Previous: <a href="building-&-running"> Building &amp; Running </a> &emsp; &emsp;
+  <h3>
+    Previous: <a href="building-&-running"> Building &amp; Running </a> &emsp; &emsp;
+  </h3>
 </div>
 
