@@ -61,7 +61,7 @@ Where:
   - `agrid.CEUSAdaptiveCalc`
   - `agrid.CEUSFixedCalc`
 - `catalogFile` is the NSHMP earthquake catalog file to read in
-- `config` is an optional configuration file for the calculations
+- `config` is an optional configuration file for the calculations. See [Configuration](configuration)
 
 ### Adaptive and Fixed Agrid
 The `CEUSAgridCalc` program computes the agrids using both the 
