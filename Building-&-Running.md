@@ -147,7 +147,7 @@ Where:
 - `catalogEndYear` is the catalog end year
 - `bValue` is the b value
 - `smoothingCorrelationLength` is the smoothing correlation length
-- `forceUniformEtennzNewmadRates` is a flag, (0 = no, 1 = yes) whether to force uniform Etennz and Newmad rates 
+- `forceUniformEtennzNewmadRates` is a flag (0 = no, 1 = yes) whether to force uniform Etennz and Newmad rates 
 
 Example:
 ```bash
