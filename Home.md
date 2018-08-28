@@ -1,7 +1,8 @@
 
 ### Overview
 
-- [Building & Running](building-&-running)
+* [Building & Running](building-&-running)
+  * [Configuration](configuration)
 
 <br> 
 
