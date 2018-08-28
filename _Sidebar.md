@@ -17,5 +17,3 @@
     </tr>
   </tbody>
 </table>
-
-<br>
