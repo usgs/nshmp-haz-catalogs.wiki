@@ -139,7 +139,7 @@ See [ena.gctrl](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/fixed
 #### 4. Run fixed agrid:
 General syntax:
 ```bash
-path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile modelInput catalogEndYear bValue smoothingCorrelationLength
+path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile modelInput catalogEndYear bValue smoothingCorrelationLength forceUniformEtennzNewmadRates
 ```
 Where:
 - `catalogFile` is the NSHMP earthquake catalog file 
@@ -147,8 +147,9 @@ Where:
 - `catalogEndYear` is the catalog end year
 - `bValue` is the b value
 - `smoothingCorrelationLength` is the smoothing correlation length
+- `forceUniformEtennzNewmadRates` is a flag, (0 = no, 1 = yes) whether to force uniform Etennz and Newmad rates 
 
 Example:
 ```bash
-path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile fixedModelExample.in 2012 1.0 50.0
+path/to/nshmp-haz-catalogs/build/exe/fixedAgrid catalogFile fixedModelExample.in 2012 1.0 50.0 1
 ```
