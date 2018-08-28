@@ -126,7 +126,7 @@ cd path/to/fixed/output/files
 
 #### 2. Copy fixed agrid model file:
 ```bash
-cp path/to/nshmp-haz-catalogs/etc/fixed/modelExample.in .
+cp path/to/nshmp-haz-catalogs/etc/fixed/fixedModelExample.in .
 ``` 
 See [fixedModelExample.in](https://github.com/usgs/nshmp-haz-catalogs/tree/master/etc/fixed/fixedModelExample.in)
 
