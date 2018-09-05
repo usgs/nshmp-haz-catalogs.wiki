@@ -57,9 +57,9 @@ java -cp path/to/nshmp-haz-catalogs/build/libs/nshmp-haz-catalogs.jar package.Cl
 
 Where:
 - `package.Class` refers to the Java package and class to use for calculations, either:
-  - `agird.CEUSAgridCalc`
-  - `agrid.CEUSAdaptiveCalc`
-  - `agrid.CEUSFixedCalc`
+  - `gov.usgs.earthquake.catalog.CEUSAgridCalc`
+  - `gov.usgs.earthquake.catalog.CEUSAdaptiveCalc`
+  - `gov.usgs.earthquake.catalog.CEUSFixedCalc`
 - `catalogFile` is the NSHMP earthquake catalog file to read in
 - `config` is an optional configuration file for the calculations. See [Configuration](configuration)
 
@@ -70,7 +70,7 @@ The `CEUSAgridCalc` program computes the agrids using both the
 agrid codes.
 
 ```bash
-java -cp nshmp-haz-catalogs.jar agrid.CEUSAgridCalc catalogFile [config]
+java -cp nshmp-haz-catalogs.jar gov.usgs.earthquake.catalog.CEUSAgridCalc catalogFile [config]
 ```
 
 
@@ -80,7 +80,7 @@ The `CEUSAdaptiveCalc` program computes the agrids using the
 agrid code.
 
 ```bash
-java -cp nshmp-haz-catalogs.jar agrid.CEUSAdaptiveCalc catalogFile [config]
+java -cp nshmp-haz-catalogs.jar gov.usgs.earthquake.catalog.CEUSAdaptiveCalc catalogFile [config]
 ```
 
 
@@ -90,7 +90,7 @@ The `CEUSFixedCalc` program computes the agrids using the
 agrid code.
 
 ```bash
-java -cp nshmp-haz-catalogs.jar agrid.CEUSFixedCalc catalogFile [config]
+java -cp nshmp-haz-catalogs.jar gov.usgs.earthquake.catalog.CEUSFixedCalc catalogFile [config]
 ```
 
 ***
